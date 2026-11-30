@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+- Detect duplicate unit identifiers and source paths and count unique hash-verified links.
+- Reconcile outcome cells and denominators against emitted records.
+- Expand the Python 3.12 reproduction instructions, add six regression tests, and use read-only CI permissions without persisted checkout credentials.
+- The frozen v1.0.0 results and archived research release are unchanged.
+
 ## 1.0.0
 
 - Preserved Catalog B's one-shot result, including all 72 localization failures.
