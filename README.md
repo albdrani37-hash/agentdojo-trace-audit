@@ -2,6 +2,8 @@
 
 Version 1.0.0 is archived at https://doi.org/10.5281/zenodo.22217485.
 
+[Sponsor this open-source research on GitHub](https://github.com/sponsors/albdrani37-hash). Sponsorship supports public evidence-validation tooling, reproducible runs, and documented release results.
+
 ### Research grant reviewers — technical evidence and funded scope
 
 The existing [Manifund public-benefit research proposal](https://manifund.org/projects/open-source-evidence-integrity-for-ai-agent-evaluations) is supported by a [**verification dossier**](MANIFUND_EVIDENCE_DOSSIER.md) documenting frozen benchmark findings, reproducibility prerequisites, failure cases, the proposed $7,500 minimum/$15,000 full-funded deliverables, budget and limits. This is distinct from the commercial services below; neither a successful grant nor external replication is claimed.
