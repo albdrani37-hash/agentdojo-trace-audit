@@ -1,5 +1,7 @@
 # AgentDojo Trace Audit
 
+**[Strategic acquisition and technology transfer](https://albdrani37-hash.github.io/FalconX/docs/acquisition.html)** — Qualified buyers may inquire about eligible original research, engineering materials and separately agreed transition support. Existing Apache-2.0 permissions remain in force; upstream code and raw traces are excluded. [Acquisition overview source](https://github.com/albdrani37-hash/FalconX/blob/main/docs/acquisition.html).
+
 Version 1.0.0 is archived at https://doi.org/10.5281/zenodo.22217485.
 
 [Sponsor this open-source research on GitHub](https://github.com/sponsors/albdrani37-hash). Sponsorship supports public evidence-validation tooling, reproducible runs, and documented release results.
